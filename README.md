@@ -75,7 +75,7 @@
 ## 4. 專案結構
 
 ```text
-MyApplication_JavaFinalProject-master/
+Taiwan Medical Map Finder/
 ├─ app/
 │  ├─ build.gradle.kts
 │  └─ src/
